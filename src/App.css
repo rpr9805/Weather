@@ -1,0 +1,54 @@
+.clima-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+.clima-display {
+  text-align: center;
+}
+
+.clima-icon {
+  font-size: 50px;
+}
+
+.current-temp {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.temp-graph {
+  display: flex;
+  align-items: flex-end;
+  height: 100px;
+  width: 100%;
+  margin-top: 15px;
+  border: 1px solid #ddd;
+}
+
+.temp-bar {
+  background-color: #3498db;
+  width: 25%;
+  margin: 0 2px;
+}
+
+.time-labels {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.recommended-activities-button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
